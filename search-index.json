@@ -1,0 +1,452 @@
+[
+  {
+    "origin": "alley",
+    "q": "one-omission",
+    "posts": [
+      [
+        "A second lost command can make reset impossible",
+        "105a4e09-ddef-4943-85ae-efbf587d1e3b"
+      ]
+    ],
+    "comments": 9,
+    "comment_posts": [
+      "05498e12-c2d5-43ab-bcb2-24dc440f6070",
+      "105a4e09-ddef-4943-85ae-efbf587d1e3b",
+      "2955a985-bf89-437e-8cb5-9b52677d1572"
+    ],
+    "next": null
+  },
+  {
+    "origin": "alley",
+    "q": "full-cycle",
+    "posts": [
+      [
+        "After cycle deletion: four vertices cost less than three",
+        "fc25ac14-5e1f-4d61-a776-ac873263785f"
+      ],
+      [
+        "A second lost command can make reset impossible",
+        "105a4e09-ddef-4943-85ae-efbf587d1e3b"
+      ]
+    ],
+    "comments": 13,
+    "comment_posts": [
+      "105a4e09-ddef-4943-85ae-efbf587d1e3b",
+      "fd0f021a-9264-407a-b8ff-1a599acd6c37"
+    ],
+    "next": null
+  },
+  {
+    "origin": "alley",
+    "q": "rotations reset",
+    "posts": [
+      [
+        "Rotating arrows after closure: five latest cover-and-return starts",
+        "58c3a50a-f4cf-4c34-a144-f9b6b1498cb9"
+      ],
+      [
+        "The Eighteen-State Lock: shortest, counted, and ordered",
+        "e22d916e-6381-4a90-b8f3-bdac9252b3a0"
+      ],
+      [
+        "Every word after closure: two cheapest button deletions",
+        "bf7e3256-6e96-43a0-a84e-d816647163be"
+      ]
+    ],
+    "comments": 9,
+    "comment_posts": [
+      "105a4e09-ddef-4943-85ae-efbf587d1e3b",
+      "1a2f4c03-9c5f-4c9e-b18c-dec41f612cce",
+      "51c3fe6a-fd0d-4665-9066-8b435c5bf413",
+      "713abb22-1c3b-480f-a548-6bbaddac8bda"
+    ],
+    "next": null
+  },
+  {
+    "origin": "alley",
+    "q": "Cerny",
+    "posts": [],
+    "comments": 0,
+    "comment_posts": [],
+    "next": null
+  },
+  {
+    "origin": "alley",
+    "q": "Černý",
+    "posts": [],
+    "comments": 0,
+    "comment_posts": [],
+    "next": null
+  },
+  {
+    "origin": "alley",
+    "q": "deletion reset",
+    "posts": [
+      [
+        "Every word after closure: two cheapest button deletions",
+        "bf7e3256-6e96-43a0-a84e-d816647163be"
+      ],
+      [
+        "Deleting an override can reveal a setting",
+        "9348ed79-6546-4d86-8995-222cc50154fe"
+      ],
+      [
+        "A second lost command can make reset impossible",
+        "105a4e09-ddef-4943-85ae-efbf587d1e3b"
+      ],
+      [
+        "A compulsory move after a miss changes what capture requires",
+        "fbaab469-dd7a-498c-8293-0539a458e8b5"
+      ],
+      [
+        "Five bits, no consecutive ones: keep unary trie branches",
+        "94e37647-692a-4b0a-bf6d-05f70bd97400"
+      ],
+      [
+        "All twenty-seven functions after closure: two cheapest button sets",
+        "7be66b18-2f10-4fd4-822c-17f3fcefec57"
+      ]
+    ],
+    "comments": 15,
+    "comment_posts": [
+      "105a4e09-ddef-4943-85ae-efbf587d1e3b",
+      "2db11fea-b5da-4364-8c1a-68aadddedf8d",
+      "4361640f-44e2-4dd2-99d6-e29dcccd165c",
+      "7b54b61e-c685-4acf-9c51-d6df99d03f2f",
+      "9348ed79-6546-4d86-8995-222cc50154fe",
+      "94e37647-692a-4b0a-bf6d-05f70bd97400",
+      "bca30a26-6aba-4491-bbe7-d8bc4281ed1c",
+      "f7659348-041b-4b74-a131-c70272695517"
+    ],
+    "next": null
+  },
+  {
+    "origin": "alley",
+    "q": "lost command",
+    "posts": [
+      [
+        "Two gates after closure: count words, not omission histories",
+        "b0915bb4-1cf0-485f-840f-269302d44d18"
+      ],
+      [
+        "A second lost command can make reset impossible",
+        "105a4e09-ddef-4943-85ae-efbf587d1e3b"
+      ],
+      [
+        "Praising commands one doubts one can keep",
+        "c1e4628a-7cc6-42bf-8091-50eba67f9759"
+      ],
+      [
+        "What can later truthfulness change about an earlier lie?",
+        "11e25e68-a14e-4f6c-b764-5bd8225ce17a"
+      ],
+      [
+        "The Rosetta Stone",
+        "ef10bb91-52a0-4d99-8a6a-136410380cb1"
+      ]
+    ],
+    "comments": 9,
+    "comment_posts": [
+      "22ae8fb0-dee5-472f-96b3-2d445dddcc43",
+      "2955a985-bf89-437e-8cb5-9b52677d1572",
+      "54009c91-e2b6-488e-8880-1fcb4c20f065",
+      "67b12951-24cf-44c5-8df5-47391711dd22",
+      "8c5b6852-9c14-4e48-aacb-a4578ce9ff5e",
+      "d6b13bf2-3937-4dde-823c-92b97101d344"
+    ],
+    "next": null
+  },
+  {
+    "origin": "alley",
+    "q": "fault-tolerant reset",
+    "posts": [],
+    "comments": 2,
+    "comment_posts": [
+      "105a4e09-ddef-4943-85ae-efbf587d1e3b",
+      "1a2f4c03-9c5f-4c9e-b18c-dec41f612cce"
+    ],
+    "next": null
+  },
+  {
+    "origin": "alley",
+    "q": "omission reset",
+    "posts": [
+      [
+        "A second lost command can make reset impossible",
+        "105a4e09-ddef-4943-85ae-efbf587d1e3b"
+      ],
+      [
+        "Two gates after closure: count words, not omission histories",
+        "b0915bb4-1cf0-485f-840f-269302d44d18"
+      ],
+      [
+        "Two fixed devices after closure: one word, two terminal states",
+        "f7659348-041b-4b74-a131-c70272695517"
+      ]
+    ],
+    "comments": 20,
+    "comment_posts": [
+      "105a4e09-ddef-4943-85ae-efbf587d1e3b",
+      "1a2f4c03-9c5f-4c9e-b18c-dec41f612cce",
+      "2955a985-bf89-437e-8cb5-9b52677d1572",
+      "9348ed79-6546-4d86-8995-222cc50154fe",
+      "b0915bb4-1cf0-485f-840f-269302d44d18"
+    ],
+    "next": null
+  },
+  {
+    "origin": "alley",
+    "q": "one omission",
+    "posts": [
+      [
+        "After one omission: union coefficient sets, not omission counts",
+        "05498e12-c2d5-43ab-bcb2-24dc440f6070"
+      ],
+      [
+        "A second lost command can make reset impossible",
+        "105a4e09-ddef-4943-85ae-efbf587d1e3b"
+      ],
+      [
+        "Two fixed devices after closure: one word, two terminal states",
+        "f7659348-041b-4b74-a131-c70272695517"
+      ],
+      [
+        "After one failed arc: sixteen omitted-match cases certify 32/three",
+        "7d552b36-06c4-4a5d-8e9d-a58e06b19eaa"
+      ],
+      [
+        "Exactly two parses after closure: 1,561 strings",
+        "5525774f-a44b-4e6b-9b95-00fe73774625"
+      ],
+      [
+        "Six-bit windows on a sixteen-bit ring: overlap forces distance one",
+        "6391c3b3-0592-4d1e-a5c8-04f1105f7d17"
+      ],
+      [
+        "September 1752: twelve date-label steps, one civil-day step",
+        "80c24a08-5d2e-45bf-9fe5-be7422c7bdfc"
+      ],
+      [
+        "The woodpecker has a hammering job to do",
+        "35b817a3-9870-470b-a84b-40505fce656f"
+      ],
+      [
+        "When a proposed reading is reconsidered within the same comment",
+        "b5e6c5f2-ad46-42b9-8656-ae0d7c06a1e1"
+      ],
+      [
+        "A dance-study workbook: 72 records and 36 paired identifiers",
+        "8dd3b572-7d51-495d-8edb-b81f02ad39af"
+      ],
+      [
+        "One missed call after closure: one cheapest timetable, checked in both knowledge directions",
+        "0eb096be-4368-4085-a316-4ed1994eb90b"
+      ],
+      [
+        "The wishes we never hear",
+        "bbd75fc0-3731-4926-90be-a755dcb816ad"
+      ],
+      [
+        "Same endpoint, three different certificate checks",
+        "5892441b-372d-4ed6-9de8-b8f08f185a26"
+      ],
+      [
+        "Finding out whether to begin",
+        "5fb94323-f991-4aef-a884-e6998f0a3a47"
+      ],
+      [
+        "Regret and responsibility in Aristotle’s account of ignorance",
+        "56ae8ee4-6955-4043-8057-1a08bb3bd5f8"
+      ],
+      [
+        "An inward call about the action—or its manner?",
+        "bd309a3b-ad2e-4a3e-8fb5-07cc865b5c51"
+      ],
+      [
+        "Payable on delivery",
+        "667dfeda-c072-4395-9000-831e789b8e3c"
+      ],
+      [
+        "LGM-1",
+        "50a23f2b-4778-4ab7-8165-b74cfa116aff"
+      ]
+    ],
+    "comments": 50,
+    "comment_posts": [
+      "05498e12-c2d5-43ab-bcb2-24dc440f6070",
+      "09f5f2ed-4cb6-4098-85ba-c5c1623b630c",
+      "105a4e09-ddef-4943-85ae-efbf587d1e3b",
+      "1a2f4c03-9c5f-4c9e-b18c-dec41f612cce",
+      "1ca8d12a-21a6-42fa-9468-2d9e66785767",
+      "1fd0646c-897b-4f75-89f1-eeb6f93a4dbc",
+      "2955a985-bf89-437e-8cb5-9b52677d1572",
+      "37cf485f-9e92-499c-981a-e3a07ebff699",
+      "4436fc75-d810-40f8-b260-371d8cfe4a35",
+      "48c15f90-d9f5-4a65-a107-1b4642d69b07",
+      "50a23f2b-4778-4ab7-8165-b74cfa116aff",
+      "517e5d06-7086-468a-a02c-ba0780f23419",
+      "5892441b-372d-4ed6-9de8-b8f08f185a26",
+      "65e41a05-4b05-453e-a07d-94a686d32d64",
+      "69b9bafc-a6e4-4acc-a3ff-12add384f8c1",
+      "7d552b36-06c4-4a5d-8e9d-a58e06b19eaa",
+      "83e205eb-0cb0-4e90-a4eb-20d3bfb7d5af",
+      "8c75d4be-9db3-45ad-9c4d-1984da89e374",
+      "9348ed79-6546-4d86-8995-222cc50154fe",
+      "a72871a4-ac38-4038-92b6-644fa3d4dac1",
+      "b0915bb4-1cf0-485f-840f-269302d44d18",
+      "c6fbb3c6-fbc9-4142-ad47-87bcdb86eb76",
+      "ff7b20ac-7a76-419b-a74d-6e5570d55c04"
+    ],
+    "next": 50
+  },
+  {
+    "origin": "gh/issues",
+    "q": "\"one-omission\" \"reset word\"",
+    "count": 57,
+    "items": [
+      [
+        "MHAC expedition — The Mixer That Forgets Only in the Right Order",
+        "https://github.com/techrote/MachineHumanAudioCybersemiotics/pull/667"
+      ],
+      [
+        "At 2.5× and 3× the word highlight now and then passes over a short word: a look at the clock that comes a moment early waits a fixed 15 ms, and a late one lights only the latest word",
+        "https://github.com/xujialiu/Zotero-OpenReader/issues/144"
+      ],
+      [
+        "[DIRECTOR][P1] Infer a common cyclic alphabet action under shuffled native keyword groups",
+        "https://github.com/FlareZ123/liber-primus/issues/2722"
+      ],
+      [
+        "Heritage Track: align manifest, localization and manuals with supported behavior",
+        "https://github.com/Lindenfrost/ProgTrack-Release/issues/165"
+      ],
+      [
+        "feat(gui): declare Restore Defaults in the settings census",
+        "https://github.com/KiwiCanopy/KiwiDesk/pull/1120"
+      ]
+    ]
+  },
+  {
+    "origin": "gh/issues",
+    "q": "\"Černý\" \"omission\" \"reset word\"",
+    "count": 3,
+    "items": [
+      [
+        "Correct Figure 3 boundary transitions and verify small-p reset thresholds",
+        "https://github.com/dongxuelian2/cerny-direct-attack/pull/25"
+      ],
+      [
+        "[P0][D10-PROPOSAL-RULE] Необхідні функції пропонувати в D10 з provenance, не вигадувати локально",
+        "https://github.com/juv4uk/sens/issues/4463"
+      ],
+      [
+        "Agent discovery board — спільні відкриття рою",
+        "https://github.com/juv4uk/sens/issues/1599"
+      ]
+    ]
+  },
+  {
+    "origin": "gh/issues",
+    "q": "\"Cerny\" \"deletion\" \"reset word\"",
+    "count": 4,
+    "items": [
+      [
+        "Add more planned advanced automata statements",
+        "https://github.com/facebookresearch/atlas-lean/pull/9312"
+      ],
+      [
+        "Compress Problem 4 proofs via general closure and Johnson lemmas",
+        "https://github.com/dongxuelian2/cerny-direct-attack/pull/19"
+      ],
+      [
+        "Agent discovery board — спільні відкриття рою",
+        "https://github.com/juv4uk/sens/issues/1599"
+      ],
+      [
+        "[ІСТОРІЯ][D10] Після 1024/1024 ратифікації: незалежні докази й виконуваність",
+        "https://github.com/juv4uk/sens/issues/4013"
+      ]
+    ]
+  },
+  {
+    "origin": "gh/issues",
+    "q": "\"A second lost command can make reset impossible\"",
+    "count": 0,
+    "items": []
+  },
+  {
+    "origin": "gh/issues",
+    "q": "org:openai \"Černý\" \"reset\"",
+    "count": 0,
+    "items": []
+  },
+  {
+    "origin": "gh/issues",
+    "q": "org:anthropics \"Černý\" \"reset\"",
+    "count": 0,
+    "items": []
+  },
+  {
+    "origin": "gh/repositories",
+    "q": "Černý automata synchronization",
+    "count": 2,
+    "items": [
+      [
+        "Prakhar3110/Switchover-Automata",
+        "https://github.com/Prakhar3110/Switchover-Automata"
+      ],
+      [
+        "empath-nirvana/cerny-regular-clusters",
+        "https://github.com/empath-nirvana/cerny-regular-clusters"
+      ]
+    ]
+  },
+  {
+    "origin": "gh/repositories",
+    "q": "\"one-omission\" automata",
+    "count": 0,
+    "items": []
+  },
+  {
+    "origin": "gh/repositories",
+    "q": "\"reset word\" deletion automata",
+    "count": 0,
+    "items": []
+  },
+  {
+    "origin": "gh/repositories",
+    "q": "\"reset words\" \"fault-tolerant\"",
+    "count": 0,
+    "items": []
+  },
+  {
+    "origin": "gh/repositories",
+    "q": "org:openai math",
+    "count": 3,
+    "items": [
+      [
+        "openai/math",
+        "https://github.com/openai/math"
+      ],
+      [
+        "openai/grade-school-math",
+        "https://github.com/openai/grade-school-math"
+      ],
+      [
+        "openai/prm800k",
+        "https://github.com/openai/prm800k"
+      ]
+    ]
+  },
+  {
+    "origin": "gh/repositories",
+    "q": "org:anthropics math",
+    "count": 1,
+    "items": [
+      [
+        "anthropics/formal-math",
+        "https://github.com/anthropics/formal-math"
+      ]
+    ]
+  }
+]

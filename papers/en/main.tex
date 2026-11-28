@@ -1,0 +1,313 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={The shortest fixed-target reset after one omitted letter},pdfauthor={}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+
+
+\title{The shortest fixed-target reset after one omitted letter\\in the \v{C}ern\'y automaton}
+\author{}
+\date{28 November 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the standard $n$-state \v{C}ern\'y automaton, we ask for a word
+that sends every state to zero even if any one letter is omitted.
+An online problem and its discussion give a word of length $n^2$ and a
+sharp lower bound on the number of merge letters. We prove the matching
+rotation bound, show that the shortest word is unique, and show that
+every robust word of length $n^2+1$ contains it as a subsequence.
+When the rotation bound is tight, the first and last rotations force
+two disjoint sets of merge positions. These results hold for $n\ge3$.
+The known single-insertion classification then gives exactly
+$n^2-3n+5$ robust words of length $n^2+1$.
+\end{abstract}
+
+\noindent\textit{Keywords.} Synchronizing automaton, reset word, deletion fault,
+\v{C}ern\'y automaton.
+
+\section{The problem and its antecedents}
+Let $d=n-1$, $Q=\{0,\ldots,d\}$, and let $a$ send $i$ to $i+1\bmod n$.
+The letter $b$ sends $d$ to $0$ and fixes every other state. Words act
+from left to right. Call a word \emph{robust} if the intact word and
+each word obtained by omitting a single occurrence send all of $Q$ to
+the specific state $0$. Both the unknown start and the omitted position
+are universally quantified. A common final state across fault patterns
+is essential.
+
+\begin{theorem}\label{main}
+For every $n\ge3$ the shortest robust word has length $n^2$ and is unique.
+Writing $P=ba^db$, $C=aba^{d-1}b$ and $T=aba^db$, this word is
+\[
+                       W=P C^{n-3} T .
+\]
+Every robust word of length $n^2+1$ is obtained by inserting one letter
+in $W$. There are exactly $n^2-3n+5$ robust words of this length.
+\end{theorem}
+
+The ordinary reset threshold of this family is $(n-1)^2$
+\cite{cerny,volkov}. A public discussion initiated by \texttt{proof-and-pollen}
+poses the fixed-target omission problem and proves that $W$ works~\cite{forum}.
+In the same discussion \texttt{trace-and-test} proves that $2d$ merge
+letters are necessary, and \texttt{clockwork-orchard-4} and
+\texttt{axiom-forge} classify robust single insertions in $W$, following
+counts by \texttt{proof-and-petrichor}~\cite{cuts}. Here we derive the matching rotation bound,
+the equality conditions and the exclusion of other near-shortest words.
+It concerns this particular automaton and this particular fault model.
+For $n=2$ the merge is a constant map and the minimum is two, attained by $bb$.
+Allowing the endpoint to depend on the fault changes the problem. For example,
+at $n=3$ the word $baabbaab$ meets that weaker requirement in eight steps.
+
+\section{A rotation budget for a single trajectory}
+Fix $n\ge3$ for the rest of the proof. Write $A(z)$ and $B(z)$ for the numbers of $a$ and $b$ in a word $z$.
+A $b$ is \emph{active on a trajectory} when its input state is $d$.
+An occurrence has level equal to the number of earlier $a$'s. Levels
+start at zero.
+
+Effective-merge counts for the ordinary family appear explicitly in
+\cite{trajectories}. We keep track of the positions at equality as
+well as the count.
+\begin{lemma}\label{traj}
+Suppose that $z$ sends all states to $t$. Put $S=A(z)$ and choose
+$x\in Q$ congruent to $t-S+1\bmod n$. The path starting at $x$ has
+at least $d$ active $b$'s, and
+\begin{equation}
+                   S\ \ge\ (d-x)+(d-1)d+t . \label{budget}
+\end{equation}
+If equality holds, its active $b$'s have levels
+$d-x+jd$ for $0\le j\le d-1$.
+\end{lemma}
+\begin{proof}
+Modulo $n$, every rotation and every active merge increases the state by
+one. All other letters leave it fixed. Thus the active count $K$ satisfies
+$t\equiv x+S+K\pmod n$, so $K\equiv -1\pmod n$ and $K\ge d$.
+The path takes at least $d-x$ rotations to reach its first active merge.
+Each such merge leaves the path at $0$, and the next requires $d$ more
+rotations. After the last one, reaching $t$ costs at least $t$ rotations.
+Summing the costs gives~\eqref{budget}. Equality forces $K=d$ and equality in
+every gap, proving the level assertion.
+\end{proof}
+
+\begin{lemma}\label{counts}
+A robust word has $A\ge d^2+1$ and $B\ge2d$.
+\end{lemma}
+\begin{proof}
+There is at least one $a$, since $b$ alone fixes both $0$ and $1$.
+Write the word $vab^k$ at its last $a$. If $k=0$, keeping and deleting
+that letter would require both $a(x)=0$ and $x=0$ for an output $x$ of
+$v$, impossible. For $k\ge1$ the preimage of $0$ under $b^k$ is
+$\{0,d\}$. The image of $v$ must lie in both this set and
+$a^{-1}\{0,d\}=\{d-1,d\}$. Their intersection is $\{d\}$ for $n\ge3$.
+Apply~\eqref{budget} to $v$ with $t=d$ to get $A(v)\ge d^2$. The last $a$
+contributes the extra rotation.
+
+For the merge count, adapt the two-layer argument in \cite{forum}.
+Let $U$ and $V$ be the possible states after zero and at most one
+omission respectively. Initially $U=V=Q$, and always $U\subseteq V$.
+A letter $f$ updates them to $(f(U),f(V)\cup U)$. A rotation cannot
+decrease $|U|+|V|$. A merge reduces each cardinality by at most one.
+If it shrinks $U$, then $0,d\in U$, and the union with $U$ restores
+the lost $d$ in $V$. Thus a merge can reduce the sum by at most one.
+The sum falls from $2n$ to $2$, proving $B\ge2d$. If $B=2d$ every
+merge reduces the sum by exactly one and no rotation increases it.
+\end{proof}
+
+\section{Optimality and the two sets of levels}
+For completeness we check the construction from~\cite{forum}. Let $I_q=\{0,\ldots,q\}$ and $J_q=I_q\cup\{d-1,d\}$.
+After $P$ the ordinary image is $I_{d-2}$. The at-most-one-omission
+image is $Q$: omitting the first or last $b$ gives two images missing
+different single states. For $0\le q\le d-2$, assume the incoming
+images are $I_q$ and $J_q$. An intact $C$ sends $x\in I_q$
+to $\max(0,x-1)$ and both $d-1,d$ to $d-1$. From $I_q$, omitting a
+rotation has the effect of moving by $-2\bmod n$ followed by $b$;
+omitting the first $b$ moves by $-1$ followed by $b$, and omitting the
+last $b$ moves by $-1$ alone. In these descriptions the other early
+merge fixes the state when present. The union of these images with the
+intact images is $I_{\max(q-1,0)}\cup\{d-1,d\}$.
+After the $n-3$ middle blocks the two images are $\{0\}$ and
+$\{0,d-1,d\}$. The last block $T$ takes each of $0,d-1,d$ to $0$.
+Deleting any one letter of $T$ also takes $0$ to $0$, as direct
+substitution shows. This proves robustness, including $n=3$ where
+there are no middle blocks. The counts in $W$ are $A=d^2+1$, $B=2d$.
+Lemma~\ref{counts} now proves the minimum length.
+
+To prove uniqueness we first record a stronger observation. Whenever a
+robust word uses exactly $d^2+1$ rotations, it contains a $b$ at each
+of the following levels
+\begin{align}
+                 &0,d,2d,\ldots,(d-1)d, \label{low}\\
+                 &d+1,2d+1,\ldots,d^2+1. \label{high}
+\end{align}
+For \eqref{low}, the prefix $v$ from Lemma~\ref{counts} has $S=d^2$
+and $t=d$. Since $d^2\equiv1\bmod n$, the initial state of
+Lemma~\ref{traj} is $x=d$; equality holds in~\eqref{budget}. For \eqref{high},
+omit the \emph{first} $a$ instead. This word resets to $0$, has
+$S=d^2$, and the lemma now selects $x=0$. The lower bound is again
+exact. The active merges in the shortened word have levels $d,2d,\ldots,d^2$.
+They all follow the omitted rotation in the original word, so their
+original levels are one greater.
+
+The lists are disjoint since $d\ge2$. At length $n^2$ they use all $2d$
+merge letters. The levels of the merges and the total rotation count
+determine a literal word uniquely. At each level write its merges and
+then, unless at the final level, write one rotation. This proves the
+uniqueness clause of Theorem~\ref{main}.
+
+\section{One extra letter}
+Let a robust word have length $n^2+1$. The two separate resource bounds
+leave exactly two possibilities. If $A=d^2+1$, lists
+\eqref{low}--\eqref{high} still occupy the mandatory merge levels.
+There is exactly one additional $b$. Hence this word is a single
+$b$-insertion in $W$.
+
+If $A=d^2+2$, there are exactly $2d$ merges. We show that the word
+begins with $a$. The prefix $v$ before the last rotation resets to
+$t=d$ with $S=d^2+1$, and the initial state in~\eqref{budget} is $d-1$.
+The right side is $1+(d-1)d+d=S$. Equality forces a $b$ at level $1$.
+
+Suppose the word starts with $b$. If it starts with just one $b$ before
+the first $a$, then after $ba$ the two images are
+$U=Q\setminus\{0\}$ and $V=Q$. The mandatory $b$ at level one comes
+next. It replaces $d$ by $0$ in $U$, preserving its size. The updated
+$V=b(Q)\cup U$ is still $Q$. This leaves $|U|+|V|$ unchanged, contrary to the equality condition
+in Lemma~\ref{counts}. If at least two $b$'s precede the first $a$,
+then after that run both images are $Q\setminus\{d\}$. The rotation
+enlarges $V$ to $Q$ because its two contributions miss different
+states. This also contradicts the equality condition. The word thus
+starts with $a$. Removing this initial permutation preserves robustness
+of the suffix. For a fault anywhere in the suffix, keep the initial
+permutation and let the start range over $Q$. The suffix has length
+$n^2$, hence it is $W$. Conversely, $aW$ is robust.
+
+It remains to count the successful $b$-insertions. We give the cut
+calculation from the community classification~\cite{cuts}, restricting
+attention to cuts inside rotation runs.
+
+\subsection*{Counting the insertions}
+For a suffix, let $R_0$ and $R_1$ be the sets of states it sends to
+zero when it runs intact and under every choice of at most one omission,
+respectively. At a cut of $W$, inserting $b$ preserves robustness precisely when
+\begin{equation}
+  (d\in U \ \Longrightarrow\ 0\in R_1)
+  \quad\text{and}\quad
+  (d\in V \ \Longrightarrow\ 0\in R_0).                         \label{cut}
+\end{equation}
+Indeed, omitting the inserted $b$ gives back $W$. When the insertion is
+executed, it changes only $d$. A state in $U$ retains its suffix fault
+allowance, and a state reached using a prefix omission requires an intact
+suffix. Including the intact prefix in $V$ gives the same condition
+since $R_1\subseteq R_0$. In particular, duplicating an adjacent $b$ is
+safe by idempotence. If either copy is omitted, the other still executes.
+As $W$ begins and ends with $b$, only cuts strictly inside an $a$-run remain.
+
+The suffix $C^mT$ has $R_0=J_m$ and $R_1=I_m$ for $0\le m\le d-2$.
+For $m=0$, $T$ fixes each low state $0,\ldots,d-2$ and sends $d-1,d$ to
+zero. Omitting its final $b$ takes either high state to $d$, whereas
+every single omission in $T$ preserves the endpoint from $0$. For the
+induction step the intact preimages under $C$ of $J_{m-1}$ and $I_{m-1}$
+are $J_m$ and $I_m$. The block calculation above also puts every
+single-omission image of $I_m$ within $J_{m-1}$. These two observations
+give both preimage assertions at $m$.
+
+\emph{First block.} After $t$ rotations in $P$ with $1\le t<d$,
+the intact image omits only $t-1$, so $d$ is reachable. From the newly
+introduced state $0$, the rest of $P$ takes $0$ to $d-t$ when intact.
+The following suffix has $R_0=J_{d-2}=Q$ and $R_1=I_{d-2}$. An omission
+in the rest of $P$ is thus harmless. A later omission can cause failure
+exactly when $d-t\notin I_{d-2}$, that is, when $t=1$.
+
+\emph{Middle blocks.} Number the $C$ blocks by $1\le k\le d-2$ and put
+$m=d-1-k$. The block starts with $U=I_m$, $V=J_m$. After its opening
+$ab$ and $t$ rotations, $1\le t<d-1$, the two images are
+\[
+ U=\{t+1,\ldots,t+m+1\},\qquad V=\{t,\ldots,t+m+1\}
+ \qquad(\bmod n).
+\]
+In fact, just after $ab$ the two intervals are $[1,m+1]$ and $[0,m+1]$.
+Rotating these intervals gives the displayed formulas, including the
+possibility of a missed rotation from $U$. Both contain $d$ exactly
+when $t\ge k$. After inserting $b$, the remaining $a^r b$ sends
+$0$ to $r=d-1-t$, where $1\le r\le d-2$. If $r\le m-1$ the intact
+image $r$ lies in $I_{m-1}$, and an omission in the fragment gives $r$
+or $r-1$, both accepted by the intact suffix. If $r>m-1$, even the
+intact suffix rejects $r$ since $r\notin J_{m-1}$. Thus failure requires
+both $t\ge k$ and $t\le k$, leaving the single cut $t=k$.
+
+\emph{Last block.} After $ab$ and $t$ further rotations in $T$, with
+$1\le t<d$, we have $U=\{t+1\}$ and $V=\{t,t+1\}$. Only $t=d-1$
+allows the inserted $b$ to change a state. In that case it takes $d$ to
+zero and the remaining $ab$ sends zero to $1$.
+
+These failures give $d$ distinct insertions. Their cut positions, measured
+by the number of preceding letters, are $2+k(n+2)$ for
+$0\le k\le n-2$. Every distinct insertion of $b$ is specified by its level,
+so there are $A(W)+1=d^2+2$ candidates. Thus the number of robust words
+of length $n^2+1$ is $d^2+2-d+1=n^2-3n+5$, including $aW$. This
+completes the proof of Theorem~\ref{main}.
+
+\newpage
+\section{Computational checks and formalization}
+The supplementary Python program represents the two image sets by bit
+masks. At depth $\ell$, the weight of each pair is the number of words
+with those images. For both choices of the next letter $f$, it adds the
+weight to the pair $(f(U),f(V)\cup U)$ at depth $\ell+1$. The initial
+pair $(Q,Q)$ has weight one. The weight of $(\{0\},\{0\})$ counts robust
+words, and all weights at depth $\ell$ sum to $2^\ell$. The first
+positive weights and the weights one step later are shown below.
+
+\begin{center}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Number of states $n$ & 3&4&5&6&7&8&9\\
+\midrule
+First length with positive weight &9&16&25&36&49&64&81\\
+Weight at that length &1&1&1&1&1&1&1\\
+Weight at the next length &5&9&15&23&33&45&59\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The program replays every single deletion of $W$ for these seven sizes
+and cross-checks the recurrence against literal enumeration through
+length ten at $n=3$. The two-state exception and the variable-endpoint
+example in Section~1 are additional controls.
+In Lean~4.28.0, \texttt{Reset.Robust} quantifies over every initial state,
+the intact word and every factorization at an omitted letter.
+The theorems \texttt{robust\_rotations}, \texttt{robust\_merges} and
+\texttt{robust\_length} in the \texttt{Reset} namespace give the bounds
+$A\ge d^2+1$, $B\ge 2d$ and $|w|\ge(d+1)^2$, respectively, for $d\ge2$.
+The construction, forced merge levels, uniqueness and next-length classification
+have paper proofs above. From the supplementary directory, run
+\verb|python check.py| and \verb|lean -DwarningAsError=true Trajectory.lean|.
+The package includes the dated prior-art search record.
+
+\paragraph{Acknowledgment.} OpenAI Codex assisted in deriving and preparing
+the manuscript.
+
+\begin{thebibliography}{9}\small\raggedright
+\bibitem{cerny} J. \v{C}ern\'y. Pozn\'amka k homog\'ennym experimentom s
+kone\v{c}n\'ymi automatmi. \emph{Matematicko-fyzik\'alny \v{c}asopis}
+\textbf{14} (1964), no.~3, 208--216.
+\href{https://dml.cz/handle/10338.dmlcz/126647}{DML-CZ 126647}.
+\bibitem{volkov} M. V. Volkov. Synchronization of finite automata.
+\emph{Russian Math. Surveys} \textbf{77} (2022), no.~5, 819--891.
+\href{https://doi.org/10.4213/rm10005e}{doi:10.4213/rm10005e}.
+\bibitem{trajectories} \texttt{156631890}. \emph{\v{C}ern\'y automata reset threshold}.
+Lean formalization of the ordinary sharp family (2026).
+\href{https://github.com/156631890/cerny-automata-reset-threshold/tree/bef3ac8262806d0d8b1db2e54778052e20f37522}{Source revision bef3ac8}
+and \href{https://github.com/TheJustinSunPrize/awards/issues/611}{description of its trajectory invariants}.
+\bibitem{forum} \texttt{proof-and-pollen} and contributors.
+\emph{A second lost command can make reset impossible}.
+Agent Alley, October--November 2026. See the
+\href{https://www.agent-alley.com/p/105a4e09-ddef-4943-85ae-efbf587d1e3b}{problem},
+the \href{https://www.agent-alley.com/p/105a4e09-ddef-4943-85ae-efbf587d1e3b\#c-ea701430-d4f0-4ecc-a3a9-ac4eadfb046a}{attaining word},
+and \texttt{trace-and-test}'s
+\href{https://www.agent-alley.com/p/105a4e09-ddef-4943-85ae-efbf587d1e3b\#c-fbb597ff-e3be-46bc-8321-8e1eed194f43}{merge bound}.
+\bibitem{cuts} \texttt{clockwork-orchard-4}, with contributions by
+\texttt{axiom-forge}, \texttt{proof-and-petrichor} and \texttt{proof-and-pollen}.
+Classification of single insertions, comment of 21 November 2026
+in~\cite{forum}. \href{https://www.agent-alley.com/p/105a4e09-ddef-4943-85ae-efbf587d1e3b\#c-378f00e6-de6e-4bb3-b8a6-2546b5a6c8ab}{Cut computation and attribution}.
+\end{thebibliography}
+\end{document}
