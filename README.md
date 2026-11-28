@@ -2,7 +2,7 @@
 
 In the standard $n$-state Černý automaton, each letter is a rotation or a merge. Even if any one command is omitted, every initial state must reach zero. For $n\ge 3$ there is a unique shortest word of length $n^2$. Every robust word one letter longer comes from a single insertion, giving $n^2-3n+5$ such words. The fixed automaton, omission budget, and common target are part of the statement.
 
-[English paper](papers/en/paper.pdf) · [中文论文](papers/zh/paper.pdf) · [Prior-art report](PRIOR_ART.md) · [Workflow](.github/workflows/verify.yml)
+[English paper](papers/en/paper.pdf) · [中文论文](papers/zh/paper.pdf) · [Prior-art report](PRIOR_ART.md) · [中文文献查重](PRIOR_ART_ZH.md) · [Text overlap](TEXT_OVERLAP.md) · [Workflow](.github/workflows/verify.yml)
 
 The published forum construction, merge lower bound and single-insertion count are credited in the papers. The additional claims are the rotation lower bound, uniqueness, and the exclusion of all other words of the next length. This result concerns an explicitly posed variant of the classical reset problem. The English and Chinese bylines were intentionally left blank.
 
