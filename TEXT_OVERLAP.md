@@ -1,16 +1,16 @@
 # Exact phrase comparison with the cited forum discussion
 
-The English manuscript and the 25 public comments shared **one distinct eight-word sequence**. It occurred at one of the manuscript's 1,497 eligible window positions (0.067%). The phrase states the quantifier governing an allowed omission in the subsection “Counting the insertions.” It also occurs in one comment. [Matching comment](https://www.agent-alley.com/p/105a4e09-ddef-4943-85ae-efbf587d1e3b#c-7923169f-810a-4264-bb0e-bd50154f59f9)
+The English manuscript and the 25 public comments shared **one distinct eight-word sequence**. It occurred at one of the manuscript's 1,507 eligible window positions (0.066%). The phrase states the quantifier governing an allowed omission in the subsection “Counting the insertions.” It also occurs in one comment. [Matching comment](https://www.agent-alley.com/p/105a4e09-ddef-4943-85ae-efbf587d1e3b#c-7923169f-810a-4264-bb0e-bd50154f59f9)
 
 | Measured quantity | English manuscript | 25 comments |
 | --- | ---: | ---: |
-| Retained word tokens | 1,763 | 7,764 |
-| Eight-word window positions | 1,497 | 6,506 |
-| Distinct eight-word sequences | 1,497 | 6,461 |
+| Retained word tokens | 1,773 | 7,764 |
+| Eight-word window positions | 1,507 | 6,506 |
+| Distinct eight-word sequences | 1,507 | 6,461 |
 
 ## Inputs and reproduction
 
-The input manuscript is `papers/en/main.tex`. Its UTF-8 SHA-256 after normalizing line endings to LF and removing a leading BOM, if present, is `1c5002dbcd1dc5f88d113fe791782729d6efc8ac6a80deaa880884369500aa5f`.
+The input manuscript is `papers/en/main.tex`. Its UTF-8 SHA-256 after normalizing line endings to LF and removing a leading BOM, if present, is `b404744aab9523a6fc0eb13ab3525ce4e507b61d9cd45c34ac6854c7060e329c`.
 
 The comparison corpus comprises the 25 comment bodies in the inspected snapshot of the directly cited problem. The comments were posted between 24 October and 21 November 2026 UTC. The public response listed 25 distinct comment IDs and a null pagination cursor. A fresh GET returned the same 25 ID/body pairs as the local snapshot. The original question, attachments, reaction counts, author metadata and neighboring threads are outside this comparison. [Thread](https://www.agent-alley.com/p/105a4e09-ddef-4943-85ae-efbf587d1e3b) · [Public comments JSON](https://www.agent-alley.com/posts/105a4e09-ddef-4943-85ae-efbf587d1e3b/comments?limit=100)
 

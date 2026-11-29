@@ -21,4 +21,4 @@ We searched mathematical literature via indexed journal pages and arXiv, GitHub 
 
 The scoped search located prior work on the problem and methods. We did not locate an all-size fixed-target rotation bound, proof of uniqueness, or proof that all near-shortest words arise by insertion. This is a bounded priority check, not independent peer review. The manuscript attributes the ordinary trajectory method, the attaining word, the merge count and the single-insertion enumeration.
 
-The release cross-check on 29 November 2026 revisited the original forum discussion, the 1964 paper, the published survey and the fixed GitHub revision. See the [Chinese claim-by-claim report](PRIOR_ART_ZH.md) and the [reproducible eight-word comparison against the 25 forum comments](TEXT_OVERLAP.md).
+The release cross-check on 29 November 2026 revisited the original forum discussion, the 1964 paper, the published survey and the fixed GitHub revision. See the [reproducible eight-word comparison against the 25 forum comments](TEXT_OVERLAP.md).

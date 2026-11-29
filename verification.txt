@@ -1,4 +1,4 @@
-Local verification on Windows, 28 November 2026
+Local verification on Windows, 29 November 2026
 Commands: python audit_lean.py and python check.py
 Python 3.14.7. Both processes exited with code 0.
 

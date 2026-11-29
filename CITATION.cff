@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the preprint below when using this paper or its reproducibility materials."
+title: "One omitted command in the Černý automaton: research materials"
+type: software
+authors:
+  - family-names: "CS Z"
+  - name: "GPT6.2 Astra"
+version: "1.0.0"
+date-released: "2026-11-29"
+repository-code: "https://github.com/1421682322-cpu/cerny-one-omission-reset"
+preferred-citation:
+  type: unpublished
+  title: "The shortest fixed-target reset after one omitted letter in the Černý automaton"
+  authors:
+    - family-names: "CS Z"
+    - name: "GPT6.2 Astra"
+  version: "1.0.0"
+  year: 2026
+  date-released: "2026-11-29"
+  notes: "Preprint. GPT6.2 Astra is credited as an AI system."
+  url: "https://github.com/1421682322-cpu/cerny-one-omission-reset/releases/tag/v1.0.0"
